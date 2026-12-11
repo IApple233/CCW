@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101c21">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models</title>
+  <meta name="description" content="A shared 3D scene, two player perspectives. CoCode-World connects a shared spatial state with reference-conditioned, joint two-player video generation.">
+  <meta property="og:title" content="CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models">
+  <meta property="og:description" content="A shared world. Two perspectives. Explore joint two-player video generation with a shared 3D proxy representation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://iapple233.github.io/CCW/">
+  <link rel="canonical" href="https://iapple233.github.io/CCW/">
+  <meta property="og:image" content="https://iapple233.github.io/CCW/assets/media/social-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/mulish-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/taste/motion/motion.css">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+  <script type="module" src="assets/app.js"></script>
+</head>
+<body>
+  <!-- Reference direction requested by the user: bold Mulish type, serif subtitle, dark cover using existing project stills. Content: cover, demo, short results, long scenes. -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#main" aria-label="CoCode-World home"><svg viewBox="0 0 30 30" fill="none" aria-hidden="true"><rect x="2" y="5" width="18" height="18" rx="3"/><rect x="10" y="9" width="18" height="18" rx="3"/><path d="m13 13 6 4-6 4v-8Z" fill="currentColor" stroke="none"/></svg><span>CoCode-World</span></a>
+      <nav aria-label="Main navigation"><a href="#demo">Demo</a><a href="#gallery">Generation results</a><a href="#long-events">Longer scenes</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="cover hero" data-enter aria-labelledby="publication-title">
+      <div class="cover-scenes" id="cover-scenes" aria-hidden="true">
+        <div class="cover-video-wall" id="cover-video-wall"></div>
+        <div class="cover-fallback">
+          <img src="assets/media/collections/actor-gta300-011-s2000-generated.webp" alt="" width="1600" height="450" decoding="async">
+          <img src="assets/media/collections/actor-gta300-016-s2000-generated.webp" alt="" width="1600" height="450" decoding="async">
+          <img src="assets/media/collections/actor-gta300-018-s2000-generated.webp" alt="" width="1600" height="450" decoding="async">
+          <img src="assets/media/collections/actor-gta300-020-s2000-generated.webp" alt="" width="1600" height="450" decoding="async">
+          <img src="assets/media/collections/actor-gta300-030-s2000-generated.webp" alt="" width="1600" height="450" decoding="async">
+          <img src="assets/media/collections/gta556-case102-s4000-seed0-generated.webp" alt="" width="1600" height="450" decoding="async">
+          <img src="assets/media/collections/gta556-case160-s4000-seed0-generated.webp" alt="" width="1600" height="450" decoding="async">
+          <img src="assets/media/collections/action200-old-short-015-s2000-generated.webp" alt="" width="1600" height="450" decoding="async">
+          <img src="assets/media/collections/action200-new-short-005-s2000-generated.webp" alt="" width="1600" height="450" decoding="async">
+        </div>
+      </div>
+      <div class="wrap cover-content">
+        <p class="eyebrow">Multi-player world models</p>
+        <h1 id="publication-title">CoCode<span>-World</span></h1>
+        <p class="cover-subtitle hero__lead">Shared 3D Proxy Representation<br>for Multi-Player World Models</p>
+        <div class="cover-actions">
+          <button class="button button-primary" id="watch-demo" type="button"><span aria-hidden="true">▶</span> Watch demo</button>
+          <a class="button button-secondary" href="#gallery">View results <span aria-hidden="true">↗</span></a>
+        </div>
+        <nav class="cover-resources" aria-label="Project resources">
+          <a href="https://arxiv.org/abs/2611.15602" target="_blank" rel="noopener noreferrer">Paper</a>
+          <a href="https://github.com/IApple233/CoCode-World" target="_blank" rel="noopener noreferrer">Code</a>
+          <a href="https://huggingface.co/iapple1/CoCode-World-Model" target="_blank" rel="noopener noreferrer">Weights</a>
+          <a href="https://huggingface.co/datasets/iapple1/CoCode-World-Data" target="_blank" rel="noopener noreferrer">Data</a>
+        </nav>
+      </div>
+      <a class="cover-scroll" href="#demo" aria-label="View the demonstration"><span>Two players. One shared world.</span><span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="demo-section section" id="demo" aria-labelledby="demo-heading">
+      <div class="wrap">
+        <div class="section-heading"><h2 id="demo-heading">The <em>demo.</em></h2><p>A shared 3D scene, seen from two perspectives.</p></div>
+        <div class="demo-frame">
+          <video id="demo-video" controls playsinline preload="none" poster="assets/media/demo-poster.webp" width="1920" height="1080" aria-label="CoCode-World full demonstration"><source src="assets/media/demo.mp4" type="video/mp4">Your browser does not support embedded video. <a href="assets/media/demo.mp4">Watch the demonstration.</a></video>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="gallery" data-collection="short" aria-labelledby="gallery-heading">
+      <div class="wrap">
+        <div class="section-heading"><h2 id="gallery-heading">Generation <em>results.</em></h2><p>Click a scene to play.<br>Drag the slider to reveal its 3D proxy.</p></div>
+        <div class="video-grid" aria-label="Short generation results" aria-busy="true"></div>
+        <nav class="collection-pagination" id="short-pagination" aria-label="Short video pages" hidden></nav>
+        <p class="collection-status" role="status" hidden></p>
+        <noscript><p>Enable JavaScript to play individual scenes, or <a href="assets/media/demo.mp4">watch the demonstration</a>.</p></noscript>
+      </div>
+    </section>
+
+    <section class="long-gallery-section section" id="long-events" data-collection="long" aria-labelledby="long-gallery-heading">
+      <div class="wrap">
+        <div class="section-heading" data-moment="letters-assemble" data-moment-opts='{"heading":"#long-gallery-heading","spread":0.4}'><h2 id="long-gallery-heading">Longer <em>scenes.</em></h2><p>A full minute in each scene.<br>Two player views, together.</p></div>
+        <div class="video-grid" aria-label="Long generation results" aria-busy="true"></div>
+        <p class="collection-status" role="status" hidden></p>
+        <noscript><p>Enable JavaScript to play individual scenes, or <a href="assets/media/demo.mp4">watch the demonstration</a>.</p></noscript>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="wordmark" href="#main"><svg viewBox="0 0 30 30" fill="none" aria-hidden="true"><rect x="2" y="5" width="18" height="18" rx="3"/><rect x="10" y="9" width="18" height="18" rx="3"/><path d="m13 13 6 4-6 4v-8Z" fill="currentColor" stroke="none"/></svg><span>CoCode-World</span></a><a href="#main">Back to top ↑</a></div></footer>
+  <script type="module" src="assets/taste/motion/motion.js"></script>
+</body>
+</html>
